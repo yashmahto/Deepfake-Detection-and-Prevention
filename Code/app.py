@@ -26,7 +26,7 @@ def predict_image(image):
 
 # Streamlit application
 st.markdown("<h1 style='text-align: center; color: grey;'>DEEP FAKE DETECTION IN SOCIAL MEDIA CONTENT</h1>", unsafe_allow_html=True)
-st.image("coverpage.png")
+st.image("coverpage2.png")
 
 # Detailed description about deepfake
 st.header("Understanding Deepfakes")
