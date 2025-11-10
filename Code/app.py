@@ -73,8 +73,8 @@ st.image("Figure_1.png")
 st.markdown("""
 ---
 **Contact Us:**
-For more information and queries, please contact us at [contact@example.com](mailto:contact@example.com).
+For more information and queries, please contact us at [yashmahto244@gmail.com](mailto:yashmahto244@gmail.com).
 
 **Follow us on:**
-[Twitter](https://twitter.com) | [LinkedIn](https://linkedin.com) | [Facebook](https://facebook.com)
+[Yash Kumar Mahto](https://twitter.com) | [LinkedIn](https://linkedin.com) | [GitHub](https://github.com)
 """)
